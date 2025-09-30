@@ -1,0 +1,2 @@
+i am in git repo
+after test the stash command
